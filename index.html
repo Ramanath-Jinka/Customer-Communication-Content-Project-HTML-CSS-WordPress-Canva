@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Meridian Help Center — Find answers fast</title>
+<meta name="description" content="Self-service knowledge base for Meridian Telecom customers — billing, network, devices, and account help.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<header class="site">
+  <div class="wrap site-bar">
+    <a class="brand" href="index.html">
+      <span class="mark"></span> Meridian Help Center <small>KB v2.4</small>
+    </a>
+    <nav class="primary">
+      <a href="#categories">Browse topics</a>
+      <a href="#articles">Recent articles</a>
+      <a href="#contact">Contact support</a>
+    </nav>
+    <a class="signin" href="#contact">Track a ticket →</a>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="wrap">
+    <div class="eyebrow">Self-service · Chat · Email</div>
+    <h1 class="hero-title">Every question gets a reference number — and an answer.</h1>
+    <p class="hero-sub">Search the knowledge base or start a conversation. Anything we can't resolve here becomes a tracked ticket, so nothing gets lost between channels.</p>
+
+    <form class="ticket-search" role="search" onsubmit="return false;">
+      <input type="text" placeholder="Search articles, e.g. “roaming charges” or ticket ID MT-10432" aria-label="Search help articles">
+      <button type="submit">Search</button>
+    </form>
+
+    <div class="ticker">
+      <span><b>1,204</b> articles</span>
+      <span class="dot">·</span>
+      <span>avg. first response <b>3h 40m</b></span>
+      <span class="dot">·</span>
+      <span><b>98%</b> CSAT last 30 days</span>
+      <span class="dot">·</span>
+      <span>chat &amp; email · <b>24/7</b></span>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="categories">
+  <div class="wrap">
+    <div class="section-head">
+      <h2>Browse by topic</h2>
+      <span class="count">4 categories</span>
+    </div>
+    <div class="cat-grid">
+
+      <a class="cat-card" href="#articles">
+        <h3>Billing &amp; Plans</h3>
+        <p>Invoices, autopay, plan changes, and proration explained in plain terms.</p>
+        <div class="meta"><span class="ref">KB-010</span><span>312 articles</span></div>
+      </a>
+
+      <a class="cat-card" href="#articles">
+        <h3>Network &amp; Coverage</h3>
+        <p>Signal drops, outage status, roaming charges, and speed troubleshooting.</p>
+        <div class="meta"><span class="ref">KB-024</span><span>287 articles</span></div>
+      </a>
+
+      <a class="cat-card" href="#articles">
+        <h3>Device Setup</h3>
+        <p>SIM activation, APN settings, eSIM transfer, and device compatibility.</p>
+        <div class="meta"><span class="ref">KB-031</span><span>198 articles</span></div>
+      </a>
+
+      <a class="cat-card" href="#articles">
+        <h3>Account &amp; Security</h3>
+        <p>Password resets, two-factor setup, and reporting unauthorized access.</p>
+        <div class="meta"><span class="ref">KB-047</span><span>171 articles</span></div>
+      </a>
+
+    </div>
+  </div>
+</section>
+
+<section class="section" id="articles">
+  <div class="wrap">
+    <div class="section-head">
+      <h2>Recently updated</h2>
+      <span class="count">showing 6 of 1,204</span>
+    </div>
+
+    <a class="ticket-row" href="#">
+      <span class="ref closed">KB-014</span>
+      <span class="row-title">Why is my bill higher than my plan price?</span>
+      <span class="row-tag">Billing &amp; Plans</span>
+      <span class="row-date">Updated Jul 14</span>
+    </a>
+    <a class="ticket-row" href="#">
+      <span class="ref closed">KB-026</span>
+      <span class="row-title">How to check for an outage in your area</span>
+      <span class="row-tag">Network &amp; Coverage</span>
+      <span class="row-date">Updated Jul 12</span>
+    </a>
+    <a class="ticket-row" href="#">
+      <span class="ref open">KB-033</span>
+      <span class="row-title">Transferring your number to an eSIM</span>
+      <span class="row-tag">Device Setup</span>
+      <span class="row-date">Updated Jul 09</span>
+    </a>
+    <a class="ticket-row" href="#">
+      <span class="ref closed">KB-041</span>
+      <span class="row-title">Understanding roaming charges before you travel</span>
+      <span class="row-tag">Billing &amp; Plans</span>
+      <span class="row-date">Updated Jul 08</span>
+    </a>
+    <a class="ticket-row" href="#">
+      <span class="ref closed">KB-052</span>
+      <span class="row-title">Turning on two-factor authentication</span>
+      <span class="row-tag">Account &amp; Security</span>
+      <span class="row-date">Updated Jul 05</span>
+    </a>
+    <a class="ticket-row" href="#">
+      <span class="ref open">KB-058</span>
+      <span class="row-title">Slow data speeds after a plan upgrade</span>
+      <span class="row-tag">Network &amp; Coverage</span>
+      <span class="row-date">Updated Jul 02</span>
+    </a>
+  </div>
+</section>
+
+<section class="section" id="contact">
+  <div class="wrap">
+    <div class="contact-band">
+      <div>
+        <h2>Still stuck? A person picks this up next.</h2>
+        <p>Chat and email support are open 24/7. Every conversation gets a reference number so you can pick the thread back up anytime.</p>
+      </div>
+      <div class="contact-actions">
+        <a class="btn primary" href="#">Start a chat</a>
+        <a class="btn ghost" href="#">Email support</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer class="site">
+  <div class="wrap" style="display:flex; justify-content:space-between; width:100%; flex-wrap:wrap; gap:10px;">
+    <span>© 2026 Meridian Telecom Help Center — sample project</span>
+    <span>Session <span class="ref">MT-10432</span></span>
+  </div>
+</footer>
+
+</body>
+</html>

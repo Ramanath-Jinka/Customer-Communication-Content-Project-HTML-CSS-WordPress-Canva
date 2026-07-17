@@ -1,0 +1,344 @@
+/* ==========================================================================
+   Meridian Help Center — stylesheet
+   Design tokens
+   ========================================================================== */
+:root {
+  --bg: #F5F6F3;
+  --panel: #FFFFFF;
+  --ink: #12213A;
+  --ink-muted: #5B6B7C;
+  --accent: #2F7D68;      /* resolved / positive */
+  --accent-soft: #E4F0EB;
+  --amber: #B5591A;       /* escalation / attention */
+  --amber-soft: #F5E6DA;
+  --line: #DADFD8;
+  --mono-bg: #EEF1EC;
+
+  --font-display: 'Space Grotesk', sans-serif;
+  --font-body: 'IBM Plex Sans', sans-serif;
+  --font-mono: 'IBM Plex Mono', monospace;
+}
+
+* { box-sizing: border-box; }
+
+html { scroll-behavior: smooth; }
+
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--ink);
+  font-family: var(--font-body);
+  font-size: 16px;
+  line-height: 1.55;
+  -webkit-font-smoothing: antialiased;
+}
+
+a { color: inherit; }
+
+img { max-width: 100%; display: block; }
+
+/* Focus visibility */
+a:focus-visible, button:focus-visible, input:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 3px;
+}
+
+.wrap {
+  max-width: 1080px;
+  margin: 0 auto;
+  padding: 0 28px;
+}
+
+/* ---------- ticket-code pill: the signature element ---------- */
+.ref {
+  font-family: var(--font-mono);
+  font-size: 12px;
+  letter-spacing: 0.03em;
+  background: var(--mono-bg);
+  color: var(--ink-muted);
+  border: 1px solid var(--line);
+  border-radius: 4px;
+  padding: 3px 8px;
+  white-space: nowrap;
+}
+.ref.open   { color: var(--amber); border-color: #E3C6AC; background: var(--amber-soft); }
+.ref.closed { color: var(--accent); border-color: #BEDCD0; background: var(--accent-soft); }
+
+/* ---------- header ---------- */
+header.site {
+  border-bottom: 1px solid var(--line);
+  background: var(--panel);
+  position: sticky;
+  top: 0;
+  z-index: 10;
+}
+.site-bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 18px 0;
+  gap: 24px;
+}
+.brand {
+  display: flex;
+  align-items: baseline;
+  gap: 10px;
+  font-family: var(--font-display);
+  font-weight: 700;
+  font-size: 20px;
+  text-decoration: none;
+  color: var(--ink);
+}
+.brand .mark {
+  width: 10px; height: 10px;
+  background: var(--accent);
+  border-radius: 2px;
+  display: inline-block;
+  transform: rotate(45deg);
+}
+.brand small {
+  font-family: var(--font-mono);
+  font-weight: 400;
+  font-size: 12px;
+  color: var(--ink-muted);
+  letter-spacing: 0.04em;
+}
+nav.primary {
+  display: flex;
+  gap: 26px;
+  font-size: 14px;
+  font-weight: 500;
+}
+nav.primary a { text-decoration: none; color: var(--ink-muted); }
+nav.primary a:hover { color: var(--ink); }
+
+.signin {
+  font-family: var(--font-mono);
+  font-size: 13px;
+  border: 1px solid var(--line);
+  border-radius: 5px;
+  padding: 7px 12px;
+  text-decoration: none;
+  color: var(--ink);
+}
+.signin:hover { border-color: var(--ink); }
+
+/* ---------- hero ---------- */
+.hero {
+  padding: 72px 0 40px;
+  border-bottom: 1px solid var(--line);
+}
+.eyebrow {
+  font-family: var(--font-mono);
+  font-size: 13px;
+  color: var(--accent);
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  margin-bottom: 14px;
+}
+h1.hero-title {
+  font-family: var(--font-display);
+  font-size: clamp(32px, 5vw, 48px);
+  line-height: 1.08;
+  margin: 0 0 16px;
+  max-width: 14ch;
+}
+.hero-sub {
+  color: var(--ink-muted);
+  max-width: 52ch;
+  font-size: 17px;
+  margin: 0 0 32px;
+}
+
+.ticket-search {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  background: var(--panel);
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  padding: 6px 6px 6px 18px;
+  max-width: 620px;
+  box-shadow: 0 1px 0 rgba(18,33,58,0.03);
+}
+.ticket-search input {
+  flex: 1;
+  border: none;
+  outline: none;
+  background: transparent;
+  font-family: var(--font-body);
+  font-size: 15px;
+  padding: 12px 0;
+  color: var(--ink);
+}
+.ticket-search input::placeholder { color: #9AA6AE; }
+.ticket-search button {
+  font-family: var(--font-mono);
+  font-size: 13px;
+  background: var(--ink);
+  color: var(--panel);
+  border: none;
+  border-radius: 6px;
+  padding: 11px 16px;
+  cursor: pointer;
+}
+.ticket-search button:hover { background: var(--accent); }
+
+/* ---------- status ticker ---------- */
+.ticker {
+  display: flex;
+  gap: 34px;
+  flex-wrap: wrap;
+  margin-top: 30px;
+  font-family: var(--font-mono);
+  font-size: 13px;
+  color: var(--ink-muted);
+}
+.ticker b { color: var(--ink); font-weight: 600; }
+.ticker .dot { color: var(--line); }
+
+/* ---------- categories ---------- */
+.section { padding: 56px 0; }
+.section-head {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  margin-bottom: 26px;
+}
+.section-head h2 {
+  font-family: var(--font-display);
+  font-size: 24px;
+  margin: 0;
+}
+.section-head .count {
+  font-family: var(--font-mono);
+  font-size: 13px;
+  color: var(--ink-muted);
+}
+
+.cat-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 16px;
+}
+.cat-card {
+  background: var(--panel);
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  padding: 20px;
+  text-decoration: none;
+  color: var(--ink);
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  transition: border-color .15s ease, transform .15s ease;
+}
+.cat-card:hover { border-color: var(--accent); transform: translateY(-2px); }
+.cat-card h3 {
+  font-family: var(--font-display);
+  font-size: 17px;
+  margin: 0;
+}
+.cat-card p {
+  margin: 0;
+  font-size: 13.5px;
+  color: var(--ink-muted);
+  flex: 1;
+}
+.cat-card .meta {
+  font-family: var(--font-mono);
+  font-size: 12px;
+  color: var(--ink-muted);
+  display: flex;
+  justify-content: space-between;
+  border-top: 1px dashed var(--line);
+  padding-top: 10px;
+}
+
+/* ---------- article list (ticket-row style) ---------- */
+.ticket-row {
+  display: grid;
+  grid-template-columns: 90px 1fr 130px 110px;
+  align-items: center;
+  gap: 16px;
+  padding: 16px 0;
+  border-bottom: 1px solid var(--line);
+  text-decoration: none;
+  color: var(--ink);
+}
+.ticket-row:hover .row-title { color: var(--accent); }
+.ticket-row:last-child { border-bottom: none; }
+.row-title { font-weight: 600; transition: color .15s ease; }
+.row-tag {
+  font-family: var(--font-mono);
+  font-size: 12px;
+  color: var(--ink-muted);
+}
+.row-date {
+  font-family: var(--font-mono);
+  font-size: 12px;
+  color: var(--ink-muted);
+  text-align: right;
+}
+
+/* ---------- contact band ---------- */
+.contact-band {
+  background: var(--ink);
+  color: var(--bg);
+  border-radius: 14px;
+  padding: 44px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+  flex-wrap: wrap;
+}
+.contact-band h2 {
+  font-family: var(--font-display);
+  font-size: 26px;
+  margin: 0 0 6px;
+}
+.contact-band p { margin: 0; color: #AEB9C4; max-width: 42ch; }
+.contact-actions { display: flex; gap: 12px; flex-wrap: wrap; }
+.btn {
+  font-family: var(--font-mono);
+  font-size: 13px;
+  border-radius: 7px;
+  padding: 12px 18px;
+  text-decoration: none;
+  border: 1px solid transparent;
+}
+.btn.primary { background: var(--accent); color: #fff; }
+.btn.primary:hover { background: #266856; }
+.btn.ghost { border-color: #3C4A5F; color: var(--bg); }
+.btn.ghost:hover { border-color: var(--bg); }
+
+/* ---------- footer ---------- */
+footer.site {
+  border-top: 1px solid var(--line);
+  padding: 28px 0 40px;
+  margin-top: 20px;
+  font-size: 13px;
+  color: var(--ink-muted);
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+footer.site .ref { margin-left: 8px; }
+
+/* ---------- responsive ---------- */
+@media (max-width: 860px) {
+  .cat-grid { grid-template-columns: repeat(2, 1fr); }
+  nav.primary { display: none; }
+}
+@media (max-width: 560px) {
+  .cat-grid { grid-template-columns: 1fr; }
+  .ticket-row { grid-template-columns: 60px 1fr; row-gap: 4px; }
+  .row-date { display: none; }
+  .contact-band { flex-direction: column; align-items: flex-start; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  * { transition: none !important; scroll-behavior: auto !important; }
+}
